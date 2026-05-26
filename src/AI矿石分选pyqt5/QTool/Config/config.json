@@ -1,0 +1,16 @@
+{
+    "set_value": {
+        "model_pt": "best.pt",
+        "type_name": "\u5bbd\u5ea6",
+        "class_name": "ore",
+        "com_port": "",
+        "fps": 30,
+        "value": 0,
+        "times": 0,
+        "size": 1,
+        "width": 640,
+        "height": 480,
+        "iou": 0.4,
+        "conf": 0.15
+    }
+}

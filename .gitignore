@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime/build outputs
+build/
+dist/
+runs/
+logs/
+result/
+*.log
+*.tmp
+*.spec
+*.pkg
+*.pyz
+
+# Large raw data and archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.avi
+*.mov
+*.mkv
+
+# Keep curated demo mp4 files, ignore raw videos elsewhere
+src/**/video/
+src/**/download/*.mp4
+
+# Ignore uncurated model artifacts inside source; curated models are in /models
+src/**/*.pt
+src/**/*.pth
+src/**/*.onnx
+src/**/weights/
+
+# Native SDK/binaries
+*.dll
+*.lib
+*.exe
+*.pdb
+Development/
